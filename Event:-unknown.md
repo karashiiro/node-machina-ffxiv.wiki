@@ -2,4 +2,4 @@ Fires on every packet receive or send involving an unidentifiable packet. In man
 
 ***
 
-See `raw` for packet information. `unknown` packets will never contain the optional properties.
+See [`raw`](https://github.com/karashiiro/node-machina-ffxiv/wiki/Event:-raw) for packet information. `unknown` packets will never contain the optional properties.
