@@ -6,13 +6,15 @@ WIP
 * [`MachinaFFXIV.stop([callback])`](https://github.com/karashiiro/node-machina-ffxiv/wiki/MachinaFFXIV.stop())
 * [`MachinaFFXIV.kill([callback])`](https://github.com/karashiiro/node-machina-ffxiv/wiki/MachinaFFXIV.kill())
 ## Implemented Events
-* `examineSearchInfo`
-* `freeCompanyMemberLogin`
-* `freeCompanyMemberLogout`
-* `freeCompanyUpdateShortMessage`
-* `marketBoardItemListing`
-* `message`
-* `playerSpawn`
-* `playerStats`
-* `playtime`
-* `updateHpMpTp`
+* [`raw`](https://github.com/karashiiro/node-machina-ffxiv/wiki/Event:-raw)
+
+* [`examineSearchInfo`](https://github.com/karashiiro/node-machina-ffxiv/wiki/Event:-examineSearchInfo)
+* [`freeCompanyMemberLogin`](https://github.com/karashiiro/node-machina-ffxiv/wiki/Event:-freeCompanyMemberLogin)
+* [`freeCompanyMemberLogout`](https://github.com/karashiiro/node-machina-ffxiv/wiki/Event:-freeCompanyMemberLogout)
+* [`freeCompanyUpdateShortMessage`](https://github.com/karashiiro/node-machina-ffxiv/wiki/Event:-freeCompanyUpdateShortMessage)
+* [`marketBoardItemListing`](https://github.com/karashiiro/node-machina-ffxiv/wiki/Event:-marketBoardItemListing)
+* [`message`](https://github.com/karashiiro/node-machina-ffxiv/wiki/Event:-message)
+* [`playerSpawn`](https://github.com/karashiiro/node-machina-ffxiv/wiki/Event:-playerSpawn)
+* [`playerStats`](https://github.com/karashiiro/node-machina-ffxiv/wiki/Event:-playerStats)
+* [`playtime`](https://github.com/karashiiro/node-machina-ffxiv/wiki/Event:-playtime)
+* [`updateHpMpTp`](https://github.com/karashiiro/node-machina-ffxiv/wiki/Event:-updateHpMpTp)
