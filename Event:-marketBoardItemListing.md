@@ -13,11 +13,12 @@ Fires whenever you view an item's listings on the market board. Contains up to 1
 }
 ```
 ### Structure properties
-* `qualities` - An array indexed by listing number from top to bottom, containing `1 | 0` whether or not the item is high-quality.
-* `materiaCounts` - An array indexed by listing number from top to bottom, containing the number of materia on the item.
-* `materiaCounts` - An array indexed by listing number from top to bottom, containing the number of materia on the item.
-* `materiaCounts` - An array indexed by listing number from top to bottom, containing the number of materia on the item.
-* `materiaCounts` - An array indexed by listing number from top to bottom, containing the number of materia on the item.
-* `materiaCounts` - An array indexed by listing number from top to bottom, containing the number of materia on the item.
-* `materiaCounts` - An array indexed by listing number from top to bottom, containing the number of materia on the item.
-* `materiaCounts` - An array indexed by listing number from top to bottom, containing the number of materia on the item.
+All arrays are indexed by listing number from top to bottom.
+* `qualities` - An array containing `1 | 0` whether or not the item is high-quality.
+* `materiaCounts` - An array containing the number of materia on the item.
+* `materia` - An array containing the materia on the item.
+* `prices` - An array containing the price per unit of the item.
+* `quantities` - An array containing the quantity of the item being sold.
+* `totals` - An array containing the price per unit multipled by the number of units.
+* `cities` - An array containing the city of the retainer.
+* `retainers` - An array containing the selling retainer's name.
