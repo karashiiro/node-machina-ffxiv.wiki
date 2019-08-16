@@ -1,7 +1,7 @@
 Creates a new instance of the wrapper. This should only be called once, if possible.
 # Usage
 ```
-const Machina = new MachinaFFXIV([options]);
+const Machina = new MachinaFFXIV(options);
 ```
 `options` is an optional object parameter containing the following properties:
 * `monitorType`
