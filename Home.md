@@ -2,7 +2,7 @@
 WIP
 ## Wrapper Methods
 * [`MachinaFFXIV([options])`](https://github.com/karashiiro/node-machina-ffxiv/wiki/Constructor) (constructor)
-* `MachinaFFXIV.start([callback])`
+* [`MachinaFFXIV.start([callback])`](https://github.com/karashiiro/node-machina-ffxiv/wiki/Start())
 * `MachinaFFXIV.stop([callback])`
 * `MachinaFFXIV.kill([callback])`
 ## Implemented Events
