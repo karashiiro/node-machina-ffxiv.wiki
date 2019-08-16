@@ -6,13 +6,10 @@ WIP
 * [`MachinaFFXIV.stop([callback])`](https://github.com/karashiiro/node-machina-ffxiv/wiki/MachinaFFXIV.stop())
 * [`MachinaFFXIV.kill([callback])`](https://github.com/karashiiro/node-machina-ffxiv/wiki/MachinaFFXIV.kill())
 ## Implemented Events
-* `cFCommence`
-* `cFRegistered`
 * `examineSearchInfo`
 * `freeCompanyMemberLogin`
 * `freeCompanyMemberLogout`
 * `freeCompanyUpdateShortMessage`
-* `initZone`
 * `marketBoardItemListing`
 * `message`
 * `playerSpawn`
