@@ -1,5 +1,4 @@
 # Documentation
-WIP
 ## Wrapper Methods
 * [`MachinaFFXIV([options])`](https://github.com/karashiiro/node-machina-ffxiv/wiki/Constructor) (constructor)
 * [`MachinaFFXIV.start([callback])`](https://github.com/karashiiro/node-machina-ffxiv/wiki/MachinaFFXIV.start())
