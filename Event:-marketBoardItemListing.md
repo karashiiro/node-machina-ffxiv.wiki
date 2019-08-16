@@ -2,6 +2,7 @@ Fires whenever you view an item's listings on the market board. Contains up to 1
 # Structure Overview
 ```
 {
+    itemID: number,
     qualities: Array,
     materiaCounts: Array,
     materia: Array,
@@ -14,6 +15,7 @@ Fires whenever you view an item's listings on the market board. Contains up to 1
 ```
 ### Structure properties
 All arrays are indexed by listing number from top to bottom.
+* `itemID` - The ID of the item that listings are being shown for.
 * `qualities` - An array containing `1 | 0` whether or not the item is high-quality.
 * `materiaCounts` - An array containing the number of materia on the item.
 * `materia` - An array containing the materia on the item.
