@@ -7,6 +7,7 @@ WIP
 * [`MachinaFFXIV.kill([callback])`](https://github.com/karashiiro/node-machina-ffxiv/wiki/MachinaFFXIV.kill())
 ## Implemented Events
 * [`raw`](https://github.com/karashiiro/node-machina-ffxiv/wiki/Event:-raw)
+* [`unknown`](https://github.com/karashiiro/node-machina-ffxiv/wiki/Event:-unknown)
 
 * [`examineSearchInfo`](https://github.com/karashiiro/node-machina-ffxiv/wiki/Event:-examineSearchInfo)
 * [`freeCompanyMemberLogin`](https://github.com/karashiiro/node-machina-ffxiv/wiki/Event:-freeCompanyMemberLogin)
