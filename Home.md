@@ -1,10 +1,10 @@
 # Documentation
 WIP
 ## Wrapper Methods
-* `MachinaFFXIV(options)` (constructor)
-* `MachinaFFXIV.start(callback)`
-* `MachinaFFXIV.stop(callback)`
-* `MachinaFFXIV.kill(callback)`
+* `MachinaFFXIV([options])` (constructor)
+* `MachinaFFXIV.start([callback])`
+* `MachinaFFXIV.stop([callback])`
+* `MachinaFFXIV.kill([callback])`
 ## Implemented Events
 * `cFCommence`
 * `cFRegistered`
