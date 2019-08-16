@@ -1,0 +1,4 @@
+# Usage
+```
+Machina.start(callback);
+```
