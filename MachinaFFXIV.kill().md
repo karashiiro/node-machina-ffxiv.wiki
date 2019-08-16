@@ -6,7 +6,7 @@ Machina.kill(callback);
 `callback` is an optional function to be called once the wrapper starts.
 ### Example
 ```
-Machina.start(() => {
+Machina.kill(() => {
     console.log("Machina killed.");
 });
 ```
