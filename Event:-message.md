@@ -9,6 +9,6 @@ Fires whenever a message is sent in chat.
 }
 ```
 ### Structure properties
-* `type` - The message channel. Party messages are unimplemented.
+* `type` - The message channel, formatted as `"message${channel}"`. Party messages are unimplemented.
 * `message` - The message that was sent.
 * `character` - The player's name.
