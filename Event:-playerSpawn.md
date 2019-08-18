@@ -2,8 +2,8 @@ Fires whenever a player is spawned in the map.
 # Structure Overview
 ```
 {
-    character: string
+    name: string
 }
 ```
 ### Structure properties
-* `character` - The player's name.
+* `name` - The player's name.
