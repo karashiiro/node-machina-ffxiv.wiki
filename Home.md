@@ -14,6 +14,7 @@
 * [`freeCompanyMemberLogin`](https://github.com/karashiiro/node-machina-ffxiv/wiki/Event:-freeCompanyMemberLogin)
 * [`freeCompanyMemberLogout`](https://github.com/karashiiro/node-machina-ffxiv/wiki/Event:-freeCompanyMemberLogout)
 * [`freeCompanyUpdateShortMessage`](https://github.com/karashiiro/node-machina-ffxiv/wiki/Event:-freeCompanyUpdateShortMessage)
+* [`itemInfo`](https://github.com/karashiiro/node-machina-ffxiv/wiki/Event:-itemInfo)
 * [`marketBoardItemListing`](https://github.com/karashiiro/node-machina-ffxiv/wiki/Event:-marketBoardItemListing)
 * [`message`](https://github.com/karashiiro/node-machina-ffxiv/wiki/Event:-message)
 * [`playerSpawn`](https://github.com/karashiiro/node-machina-ffxiv/wiki/Event:-playerSpawn)
