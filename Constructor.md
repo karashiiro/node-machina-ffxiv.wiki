@@ -5,7 +5,7 @@ const Machina = new MachinaFFXIV(options);
 ```
 `options` is an optional object parameter containing the following properties:
 * `monitorType`
-    - This should either be disincluded or set to `"WinPCap"`. If you set this to `"WinPCap"`, please add the corresponding DLL to the MachinaWrapper folder in your installation.
+    - This should either be disincluded or set to `"WinPCap"`. If you set this to `"WinPCap"`, please install the WinPCap driver.
 * `pid`
     - This should either be disincluded or set to your FFXIV process ID. This is only necessary if you are multiboxing the game.
 * `ip`
